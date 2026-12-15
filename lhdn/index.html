@@ -5,9 +5,164 @@
 <link rel="icon" type="image/png" sizes="32x32" href="img/favicon-32x32.png">
 <link rel="icon" type="image/png" sizes="16x16" href="img/favicon-16x16.png">
 <link rel="manifest" href="/site.webmanifest">
+<meta name="author" content="Mohd Azlan bin Ab Aziz">
 <title>Laman Web LHDN Sementara</title>
 </head>
 <body>
-
+<table>
+<tr>
+<td><img height="100" src="img/lhdn.png">
+</td>
+<td>BORANG NYATA INDIVIDU <br>
+[PEMASTAUTIN YANG TIDAK MENJALANKAN PERNIAGAAN]<br>
+DI BAWAH SEKSYEN 77 AKTA CUKAI PENDAPATAN 1967<br>
+Borang ini ditetapkan di bawah seksyen 152 Akta Cukai Pendapatan 1967<br>
+Rekod dan dokumen yang digunakan dalam pengiraan cukai hendaklah disimpan selama 7 tahun untuk rujukan dan semakan LHDNM</td>
+<td>
+<img height="100" src="img/logo_kanan.jpeg">
+</td>
+</tr>
+</table>
+<table border="0" cellpadding="4" cellspacing="0" width="850" style="font-family: Verdana; font-size: 12px;">
+    <tr>
+      <td width="330">Nama <span style="font-size: 10px;">(seperti di dokumen pengenalan diri)</span></td>
+      <td><input type="text" name="nama" size="65" style="background-color: #ffffcc; border: 1px solid #999999;"></td>
+    </tr>
+    <tr>
+      <td>No. Cukai Pendapatan</td>
+      <td>
+        <input type="text" name="no_cukai_prefix" size="3" style="background-color: #ffffcc; border: 1px solid #999999;">
+        <input type="text" name="no_cukai_num" size="18" style="background-color: #ffffcc; border: 1px solid #999999;">
+      </td>
+    </tr>
+    <tr>
+      <td>No. Pengenalan</td>
+      <td><input type="text" name="no_pengenalan" size="18" style="background-color: #ffffcc; border: 1px solid #999999;"></td>
+    </tr>
+    <tr>
+      <td>No. Pasport Semasa</td>
+      <td><input type="text" name="no_pasport" size="25" style="border: 1px solid #999999;"></td>
+    </tr>
+    <tr>
+      <td>*Warganegara</td>
+      <td>
+        <select name="warganegara" style="width: 380px;">
+          <option value=""></option>
+        </select>
+      </td>
+    </tr>
+    <tr>
+      <td>*Jantina</td>
+      <td>
+        <select name="jantina" style="width: 110px;">
+          <option value=""></option>
+        </select>
+      </td>
+    </tr>
+    <tr>
+      <td>*Tarikh Lahir</td>
+      <td>
+        <select name="lahir_hari" style="width: 50px;"><option value=""></option></select> <b>/</b>
+        <select name="lahir_bulan" style="width: 50px;"><option value=""></option></select> <b>/</b>
+        <input type="text" name="lahir_tahun" size="6" style="border: 1px solid #999999;">
+        <span style="font-size: 11px;">&nbsp;hh/bb/tttt</span>
+      </td>
+    </tr>
+    <tr>
+      <td>*Status Pada 31-12-2017</td>
+      <td>
+        <select name="status" style="width: 120px;">
+          <option value=""></option>
+        </select>
+      </td>
+    </tr>
+    <tr>
+      <td>Tarikh Kahwin / Cerai / Mati</td>
+      <td>
+        <select name="status_hari" style="width: 50px;"><option value=""></option></select> <b>/</b>
+        <select name="status_bulan" style="width: 50px;"><option value=""></option></select> <b>/</b>
+        <input type="text" name="status_tahun" size="6" style="border: 1px solid #999999;">
+        <span style="font-size: 11px;">&nbsp;hh/bb/tttt</span>
+      </td>
+    </tr>
+    <tr>
+      <td>*Jenis Taksiran</td>
+      <td>
+        <select name="jenis_taksiran" style="width: 410px;">
+          <option value=""></option>
+        </select>
+      </td>
+    </tr>
+    <tr>
+      <td>*Layak menuntut insentif di bawah seksyen 127</td>
+      <td>
+        <select name="insentif" style="width: 410px;">
+          <option value=""></option>
+        </select>
+      </td>
+    </tr>
+    <tr>
+      <td>No. Telefon</td>
+      <td>
+        <input type="text" name="no_telefon" size="25" style="border: 1px solid #999999;">
+        &nbsp;No. Majikan &nbsp;E&nbsp;
+        <input type="text" name="no_majikan" size="18" style="border: 1px solid #999999;">
+      </td>
+    </tr>
+    <tr>
+      <td valign="top">No. Telefon Bimbit Didaftarkan di LHDNM</td>
+      <td>
+        <input type="text" name="tel_bimbit_prefix" size="4" style="background-color: #ffffcc; border: 1px solid #999999;">
+        <input type="text" name="tel_bimbit_num" size="16" style="background-color: #ffffcc; border: 1px solid #999999;">
+        <span style="color: #cc3333; font-weight: bold;">&nbsp;&#9432;</span><br>
+        <span style="color: #cc3333; font-size: 11px;">No. Telefon Bimbit didaftarkan di LHDNM akan digunakan untuk penghantaran TAC (jika berkaitan)</span>
+      </td>
+    </tr>
+    <tr>
+      <td>* No. Telefon Bimbit Baru</td>
+      <td>
+        <select name="tel_baru_prefix" style="width: 55px;"><option value=""></option></select>
+        <span style="color: #cc3333; font-weight: bold;">&nbsp;&#9432;&nbsp;</span>
+        <input type="text" name="tel_baru_num" size="16" style="border: 1px solid #999999;">
+        <span style="color: #cc3333; font-weight: bold;">&nbsp;&#9432;</span>
+      </td>
+    </tr>
+    <tr>
+      <td>e-Mel</td>
+      <td><input type="email" name="emel" size="65" style="border: 1px solid #999999;"></td>
+    </tr>
+    <tr>
+      <td>Nama Bank</td>
+      <td>
+        <select name="nama_bank" style="width: 410px;">
+          <option value=""></option>
+        </select>
+      </td>
+    </tr>
+    <tr>
+      <td valign="top">No. Akaun Bank</td>
+      <td>
+        <input type="text" name="no_akaun" size="62" style="border: 1px solid #999999;">
+        <span style="color: #cc3333; font-weight: bold;">&nbsp;&#9432;</span><br>
+        <span style="color: #cc3333; font-size: 11px;">Pastikan No. Akaun Bank yang dimasukkan adalah tepat dan betul bagi tujuan bayaran balik terus ke akaun anda, jika ada.</span>
+      </td>
+    </tr>
+    <tr>
+      <td valign="top">* Melupuskan aset di bawah Akta Cukai Keuntungan Harta Tanah 1976</td>
+      <td valign="top">
+        <select name="lupus_aset" style="width: 75px;">
+          <option value=""></option>
+        </select>
+      </td>
+    </tr>
+    <tr>
+      <td>Melaporkan pelupusan tersebut kepada LHDNM</td>
+      <td>
+        <select name="lapor_pelupusan" style="width: 75px;">
+          <option value=""></option>
+        </select>
+      </td>
+    </tr>
+  </table>
 </body>
 </html>
